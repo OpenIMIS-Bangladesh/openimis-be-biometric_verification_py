@@ -1,0 +1,176 @@
+Requirement already satisfied: django in d:\openimis\backend\venv\lib\site-packages (4.2.30)
+Requirement already satisfied: djangorestframework in d:\openimis\backend\venv\lib\site-packages (3.17.2)
+Requirement already satisfied: graphene-django in d:\openimis\backend\venv\lib\site-packages (2.16.0)
+Requirement already satisfied: openimis-be-core in d:\openimis\backend\openimis-be-core_py (1.11.0)
+Collecting opencv-python-headless
+  Downloading opencv_python_headless-5.0.0.93-cp37-abi3-win_amd64.whl (43.8 MB)
+     ---------------------------------------- 43.8/43.8 MB 2.1 MB/s eta 0:00:00
+Requirement already satisfied: numpy in d:\openimis\backend\venv\lib\site-packages (2.2.6)
+Collecting tf-keras
+  Downloading tf_keras-2.21.0-py3-none-any.whl (1.7 MB)
+     ---------------------------------------- 1.7/1.7 MB 2.0 MB/s eta 0:00:00
+Collecting deepface
+  Downloading deepface-0.0.100-py3-none-any.whl (170 kB)
+     -------------------------------------- 170.7/170.7 kB 2.6 MB/s eta 0:00:00
+Requirement already satisfied: sqlparse>=0.3.1 in d:\openimis\backend\venv\lib\site-packages (from django) (0.5.5)
+Requirement already satisfied: asgiref<4,>=3.6.0 in d:\openimis\backend\venv\lib\site-packages (from django) (3.12.1)
+Requirement already satisfied: tzdata in d:\openimis\backend\venv\lib\site-packages (from django) (2026.3)
+Requirement already satisfied: singledispatch>=3.4.0.3 in d:\openimis\backend\venv\lib\site-packages (from graphene-django) (4.1.2)
+Requirement already satisfied: promise>=2.1 in d:\openimis\backend\venv\lib\site-packages (from graphene-django) (2.3)
+Requirement already satisfied: text-unidecode in d:\openimis\backend\venv\lib\site-packages (from graphene-django) (1.3)
+Requirement already satisfied: graphql-core<3,>=2.1.0 in d:\openimis\backend\venv\lib\site-packages (from graphene-django) (2.3.2)
+Requirement already satisfied: graphene<3,>=2.1.7 in d:\openimis\backend\venv\lib\site-packages (from graphene-django) (2.1.9)
+Requirement already satisfied: isodate in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (0.7.2)
+Requirement already satisfied: django-db-signals in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (0.1.1)
+Requirement already satisfied: cached-property in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (2.0.1)
+Requirement already satisfied: nepalicalendar in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (0.4)
+Requirement already satisfied: django-simple-history in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (3.12.0)
+Requirement already satisfied: django-dirtyfields in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (1.4.1)
+Requirement already satisfied: websocket-client in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (1.9.0)
+Requirement already satisfied: jsonschema in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (4.26.0)
+Requirement already satisfied: password-validator in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (1.0)
+Requirement already satisfied: zxcvbn in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (4.4.28)
+Requirement already satisfied: django-ratelimit in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (4.1.0)
+Requirement already satisfied: pandas in d:\openimis\backend\venv\lib\site-packages (from openimis-be-core) (2.3.3)
+Collecting tensorflow<2.22,>=2.21
+  Downloading tensorflow-2.21.0-cp310-cp310-win_amd64.whl (350.6 MB)
+     -------------------------------------- 350.6/350.6 MB 2.2 MB/s eta 0:00:00
+Collecting lightphe>=0.0.15
+  Downloading lightphe-0.0.25-py3-none-any.whl (70 kB)
+     ---------------------------------------- 70.4/70.4 kB 3.8 MB/s eta 0:00:00
+Collecting fire>=0.4.0
+  Downloading fire-0.7.1-py3-none-any.whl (115 kB)
+     -------------------------------------- 115.9/115.9 kB 3.4 MB/s eta 0:00:00
+Requirement already satisfied: Pillow>=5.2.0 in d:\openimis\backend\venv\lib\site-packages (from deepface) (12.3.0)
+Collecting tqdm>=4.30.0
+  Downloading tqdm-4.70.0-py3-none-any.whl (80 kB)
+     ---------------------------------------- 80.2/80.2 kB 4.4 MB/s eta 0:00:00
+Requirement already satisfied: requests>=2.27.1 in d:\openimis\backend\venv\lib\site-packages (from deepface) (2.32.5)
+Collecting mtcnn>=0.1.0
+  Downloading mtcnn-1.0.0-py3-none-any.whl (1.9 MB)
+     ---------------------------------------- 1.9/1.9 MB 2.1 MB/s eta 0:00:00
+Collecting Flask>=1.1.2
+  Using cached flask-3.1.3-py3-none-any.whl (103 kB)
+Collecting gdown>=3.10.1
+  Downloading gdown-6.1.0-py3-none-any.whl (19 kB)
+Requirement already satisfied: python-dotenv>=1.0.1 in d:\openimis\backend\venv\lib\site-packages (from deepface) (1.2.2)
+Collecting lightdsa>=0.0.3
+  Downloading lightdsa-0.0.3-py3-none-any.whl (17 kB)
+Collecting opencv-python>=4.5.5.64
+  Downloading opencv_python-5.0.0.93-cp37-abi3-win_amd64.whl (44.0 MB)
+     ---------------------------------------- 44.0/44.0 MB 1.3 MB/s eta 0:00:00
+Collecting flask-cors>=4.0.1
+  Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+Collecting retina-face>=0.0.14
+  Downloading retina_face-0.0.18-py3-none-any.whl (24 kB)
+Collecting gunicorn>=20.1.0
+  Downloading gunicorn-26.0.0-py3-none-any.whl (212 kB)
+     -------------------------------------- 212.0/212.0 kB 1.6 MB/s eta 0:00:00
+Collecting keras>=2.2.0
+  Downloading keras-3.12.4-py3-none-any.whl (2.1 MB)
+     ---------------------------------------- 2.1/2.1 MB 1.4 MB/s eta 0:00:00
+Requirement already satisfied: typing_extensions>=4 in d:\openimis\backend\venv\lib\site-packages (from asgiref<4,>=3.6.0->django) (4.16.0)
+Collecting termcolor
+  Downloading termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Collecting jinja2>=3.1.2
+  Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting werkzeug>=3.1.0
+  Using cached werkzeug-3.1.8-py3-none-any.whl (226 kB)
+Requirement already satisfied: click>=8.1.3 in d:\openimis\backend\venv\lib\site-packages (from Flask>=1.1.2->deepface) (8.4.2)
+Collecting markupsafe>=2.1.1
+  Using cached markupsafe-3.0.3-cp310-cp310-win_amd64.whl (15 kB)
+Collecting itsdangerous>=2.2.0
+  Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Collecting blinker>=1.9.0
+  Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Collecting beautifulsoup4
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+     -------------------------------------- 109.9/109.9 kB 2.1 MB/s eta 0:00:00
+Collecting filelock
+  Downloading filelock-3.32.2-py3-none-any.whl (98 kB)
+     ---------------------------------------- 98.8/98.8 kB 1.4 MB/s eta 0:00:00
+Requirement already satisfied: graphql-relay<3,>=2 in d:\openimis\backend\venv\lib\site-packages (from graphene<3,>=2.1.7->graphene-django) (2.0.1)
+Requirement already satisfied: six<2,>=1.10.0 in d:\openimis\backend\venv\lib\site-packages (from graphene<3,>=2.1.7->graphene-django) (1.17.0)
+Requirement already satisfied: aniso8601<=7,>=3 in d:\openimis\backend\venv\lib\site-packages (from graphene<3,>=2.1.7->graphene-django) (7.0.0)
+Requirement already satisfied: rx<2,>=1.6 in d:\openimis\backend\venv\lib\site-packages (from graphql-core<3,>=2.1.0->graphene-django) (1.6.3)
+Requirement already satisfied: packaging in d:\openimis\backend\venv\lib\site-packages (from gunicorn>=20.1.0->deepface) (26.3)
+Collecting absl-py
+  Downloading absl_py-2.5.0-py3-none-any.whl (137 kB)
+     -------------------------------------- 137.4/137.4 kB 2.0 MB/s eta 0:00:00
+Collecting ml-dtypes
+  Downloading ml_dtypes-0.5.4-cp310-cp310-win_amd64.whl (210 kB)
+     -------------------------------------- 210.7/210.7 kB 2.1 MB/s eta 0:00:00
+Collecting optree
+  Downloading optree-0.19.1-cp310-cp310-win_amd64.whl (327 kB)
+     -------------------------------------- 327.9/327.9 kB 1.7 MB/s eta 0:00:00
+Collecting namex
+  Downloading namex-0.1.0-py3-none-any.whl (5.9 kB)
+Collecting h5py
+  Downloading h5py-3.16.0-cp310-cp310-win_amd64.whl (3.2 MB)
+     ---------------------------------------- 3.2/3.2 MB 1.8 MB/s eta 0:00:00
+Collecting rich
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+     -------------------------------------- 310.7/310.7 kB 2.1 MB/s eta 0:00:00
+Collecting lightecc
+  Downloading lightecc-0.0.7-py3-none-any.whl (51 kB)
+     -------------------------------------- 51.3/51.3 kB 662.4 kB/s eta 0:00:00
+Collecting sympy
+  Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+     ---------------------------------------- 6.3/6.3 MB 1.5 MB/s eta 0:00:00
+Collecting lz4>=4.3.3
+  Downloading lz4-4.4.5-cp310-cp310-win_amd64.whl (99 kB)
+     ---------------------------------------- 99.5/99.5 kB 5.6 MB/s eta 0:00:00
+Collecting joblib>=1.4.2
+  Downloading joblib-1.5.3-py3-none-any.whl (309 kB)
+     ------------------------------------ 309.1/309.1 kB 562.8 kB/s eta 0:00:00
+Requirement already satisfied: pytz>=2020.1 in d:\openimis\backend\venv\lib\site-packages (from pandas->openimis-be-core) (2026.3.post1)
+Requirement already satisfied: python-dateutil>=2.8.2 in d:\openimis\backend\venv\lib\site-packages (from pandas->openimis-be-core) (2.9.0.post0)
+Requirement already satisfied: charset_normalizer<4,>=2 in d:\openimis\backend\venv\lib\site-packages (from requests>=2.27.1->deepface) (3.4.9)
+Requirement already satisfied: urllib3<3,>=1.21.1 in d:\openimis\backend\venv\lib\site-packages (from requests>=2.27.1->deepface) (2.7.0)
+Requirement already satisfied: idna<4,>=2.5 in d:\openimis\backend\venv\lib\site-packages (from requests>=2.27.1->deepface) (3.18)
+Requirement already satisfied: certifi>=2017.4.17 in d:\openimis\backend\venv\lib\site-packages (from requests>=2.27.1->deepface) (2026.7.22)
+Requirement already satisfied: setuptools in d:\openimis\backend\venv\lib\site-packages (from tensorflow<2.22,>=2.21->tf-keras) (65.5.0)
+Collecting astunparse>=1.6.0
+  Downloading astunparse-1.6.3-py2.py3-none-any.whl (12 kB)
+Requirement already satisfied: protobuf<8.0.0,>=6.31.1 in d:\openimis\backend\venv\lib\site-packages (from tensorflow<2.22,>=2.21->tf-keras) (7.35.1)
+Collecting flatbuffers>=25.9.23
+  Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting opt_einsum>=2.3.2
+  Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+     ---------------------------------------- 71.9/71.9 kB 1.3 MB/s eta 0:00:00
+Collecting h5py
+  Downloading h5py-3.14.0-cp310-cp310-win_amd64.whl (2.9 MB)
+     ---------------------------------------- 2.9/2.9 MB 2.3 MB/s eta 0:00:00
+Collecting libclang>=13.0.0
+  Downloading libclang-18.1.1-py2.py3-none-win_amd64.whl (26.4 MB)
+     ---------------------------------------- 26.4/26.4 MB 1.2 MB/s eta 0:00:00
+Requirement already satisfied: grpcio<2.0,>=1.24.3 in d:\openimis\backend\venv\lib\site-packages (from tensorflow<2.22,>=2.21->tf-keras) (1.83.0)
+Collecting google_pasta>=0.1.1
+  Downloading google_pasta-0.2.0-py3-none-any.whl (57 kB)
+     ---------------------------------------- 57.5/57.5 kB ? eta 0:00:00
+Collecting gast!=0.5.0,!=0.5.1,!=0.5.2,>=0.2.1
+  Downloading gast-0.7.0-py3-none-any.whl (22 kB)
+Collecting wrapt>=1.11.0
+  Downloading wrapt-2.3.0-cp310-cp310-win_amd64.whl (80 kB)
+     ---------------------------------------- 80.7/80.7 kB 1.1 MB/s eta 0:00:00
+Requirement already satisfied: colorama in d:\openimis\backend\venv\lib\site-packages (from tqdm>=4.30.0->deepface) (0.4.6)
+Requirement already satisfied: rpds-py>=0.25.0 in d:\openimis\backend\venv\lib\site-packages (from jsonschema->openimis-be-core) (0.30.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in d:\openimis\backend\venv\lib\site-packages (from jsonschema->openimis-be-core) (2025.9.1)
+Requirement already satisfied: attrs>=22.2.0 in d:\openimis\backend\venv\lib\site-packages (from jsonschema->openimis-be-core) (26.1.0)
+Requirement already satisfied: referencing>=0.28.4 in d:\openimis\backend\venv\lib\site-packages (from jsonschema->openimis-be-core) (0.37.0)
+Requirement already satisfied: wheel<1.0,>=0.23.0 in d:\openimis\backend\venv\lib\site-packages (from astunparse>=1.6.0->tensorflow<2.22,>=2.21->tf-keras) (0.48.0)
+Collecting mpmath<1.4,>=1.1.0
+  Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+     -------------------------------------- 536.2/536.2 kB 2.0 MB/s eta 0:00:00
+Collecting soupsieve>=1.6.1
+  Downloading soupsieve-2.9.2-py3-none-any.whl (37 kB)
+Collecting PySocks!=1.5.7,>=1.5.6
+  Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+Collecting markdown-it-py>=2.2.0
+  Downloading markdown_it_py-4.2.0-py3-none-any.whl (91 kB)
+     ---------------------------------------- 91.7/91.7 kB 1.3 MB/s eta 0:00:00
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in d:\openimis\backend\venv\lib\site-packages (from rich->keras>=2.2.0->deepface) (2.20.0)
+Collecting mdurl~=0.1
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Installing collected packages: namex, mpmath, libclang, flatbuffers, wrapt, tqdm, termcolor, sympy, soupsieve, PySocks, optree, opt_einsum, opencv-python-headless, opencv-python, ml-dtypes, mdurl, markupsafe, lz4, joblib, itsdangerous, h5py, gunicorn, google_pasta, gast, filelock, blinker, absl-py, werkzeug, mtcnn, markdown-it-py, lightecc, jinja2, fire, beautifulsoup4, astunparse, rich, lightphe, lightdsa, gdown, Flask, keras, flask-cors, tensorflow, tf-keras, retina-face, deepface
+Successfully installed Flask-3.1.3 PySocks-1.7.1 absl-py-2.5.0 astunparse-1.6.3 beautifulsoup4-4.15.0 blinker-1.9.0 deepface-0.0.100 filelock-3.32.2 fire-0.7.1 flask-cors-6.0.5 flatbuffers-25.12.19 gast-0.7.0 gdown-6.1.0 google_pasta-0.2.0 gunicorn-26.0.0 h5py-3.14.0 itsdangerous-2.2.0 jinja2-3.1.6 joblib-1.5.3 keras-3.12.4 libclang-18.1.1 lightdsa-0.0.3 lightecc-0.0.7 lightphe-0.0.25 lz4-4.4.5 markdown-it-py-4.2.0 markupsafe-3.0.3 mdurl-0.1.2 ml-dtypes-0.5.4 mpmath-1.3.0 mtcnn-1.0.0 namex-0.1.0 opencv-python-5.0.0.93 opencv-python-headless-5.0.0.93 opt_einsum-3.4.0 optree-0.19.1 retina-face-0.0.18 rich-15.0.0 soupsieve-2.9.2 sympy-1.14.0 tensorflow-2.21.0 termcolor-3.3.0 tf-keras-2.21.0 tqdm-4.70.0 werkzeug-3.1.8 wrapt-2.3.0

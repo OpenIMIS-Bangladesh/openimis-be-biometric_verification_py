@@ -155,7 +155,7 @@ class BiometricVerificationConsumer(AsyncConsumer):
         logger.info(f"⏰ Timestamp: {current_time}")
         logger.info(f"📊 Verification #{self.verification_count + 1}")
 
-        insuree_uuid = payload.get('insuree_uuid')
+        document_id = payload.get('document_id')
         frame_b64 = payload.get('frame')
         claim_code = payload.get('claim_code')  # Claim code from QR scan
         step_name = payload.get('step_name', 'unknown')  # e.g. 'reception', 'consultation'
@@ -163,17 +163,17 @@ class BiometricVerificationConsumer(AsyncConsumer):
         device_id = payload.get('device_id', '')  # Optional
 
         logger.info(f"📋 Request details:")
-        logger.info(f"   • Insuree UUID:  {insuree_uuid}")
+        logger.info(f"   • Insuree UUID:  {document_id}")
         logger.info(f"   • Claim code:    {claim_code or '(none)'}")
         logger.info(f"   • Step name:     {step_name}")
         logger.info(f"   • Frame size:    {len(frame_b64) if frame_b64 else 0} chars")
         logger.info(f"   • Device:        {device_id[:50] if device_id else '(none)'}...")
 
-        if not insuree_uuid or not frame_b64:
+        if not document_id or not frame_b64:
             logger.error(f"❌ Missing required data:")
-            logger.error(f"   • insuree_uuid: {'✓' if insuree_uuid else '✗ MISSING'}")
+            logger.error(f"   • document_id: {'✓' if document_id else '✗ MISSING'}")
             logger.error(f"   • frame_b64:    {'✓' if frame_b64 else '✗ MISSING'}")
-            await self._send_error("Missing insuree_uuid or frame in payload")
+            await self._send_error("Missing document_id or frame in payload")
             return
 
         try:
@@ -181,7 +181,7 @@ class BiometricVerificationConsumer(AsyncConsumer):
             # Call the BiometricService (synchronous call wrapped for async context)
             # Use sync_to_async to safely call Django ORM from async consumer
             result = await sync_to_async(BiometricService.verify_face)(
-                insuree_uuid=insuree_uuid,
+                document_id=document_id,
                 frame_b64=frame_b64,
                 user=self.scope.get('user')
             )
@@ -236,7 +236,7 @@ class BiometricVerificationConsumer(AsyncConsumer):
             logger.info("║" + " " * 21 + "VERIFICATION COMPLETE" + " " * 27 + "║")
             logger.info("╚" + "═" * 68 + "╝")
             logger.info(f"✓ Verification #{self.verification_count} completed")
-            logger.info(f"✓ Insuree:       {insuree_uuid}")
+            logger.info(f"✓ Insuree:       {document_id}")
             logger.info(f"✓ Result:        {'✅ VERIFIED' if result.verified else '❌ NOT VERIFIED'}")
             logger.info(f"✓ Confidence:    {result.confidence:.2f}%" if result.confidence else "✓ Confidence:    N/A")
             logger.info(f"✓ Distance:      {result.distance:.6f}" if result.distance else "✓ Distance:      N/A")

@@ -33,12 +33,20 @@ class BiometricEmbedding(models.Model):
     )
 
     # Lazy FK — avoids a hard import-time dependency on the insuree module.
-    insuree = models.OneToOneField(
-        "insuree.Insuree",
+    workforce_document = models.OneToOneField(
+        "workforce.WorkforceDocument",
         on_delete=models.CASCADE,
-        related_name="biometric_embedding",
+        related_name="biometric_embedding_record",
         db_index=True,
+        null=True,  # Add this
+        blank=True, # Add this
     )
+    # insuree = models.OneToOneField(
+    #     "insuree.Insuree",
+    #     on_delete=models.CASCADE,
+    #     related_name="biometric_embedding",
+    #     db_index=True,
+    # )
 
     # The embedding vector produced by the model.
     embedding = models.JSONField(
@@ -81,13 +89,14 @@ class BiometricEmbedding(models.Model):
     )
 
     class Meta:
+        app_label = "biometric_verification"
         db_table = "biometric_embedding"
         verbose_name = "Biometric Embedding"
         verbose_name_plural = "Biometric Embeddings"
 
     def __str__(self):
         return (
-            f"BiometricEmbedding(insuree={self.insuree_id}, "
+            f"BiometricEmbedding(document={self.workforce_document}, "
             f"model={self.model_name}, provider={self.provider})"
         )
 
@@ -172,6 +181,7 @@ class ClaimFacialAudit(HistoryModel):
     )
 
     class Meta:
+        app_label = "biometric_verification"
         db_table = "claim_facial_audit"
         verbose_name = "Claim Facial Audit"
         verbose_name_plural = "Claim Facial Audits"
