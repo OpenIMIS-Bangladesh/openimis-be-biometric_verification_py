@@ -301,3 +301,36 @@ def _to_numpy(image_bytes: bytes):
         # numpy / Pillow not available — fall back to bytes directly.
         # DeepFace can also handle raw bytes in some versions.
         return image_bytes
+
+# def _to_numpy(image_bytes: bytes):
+#     """
+#     Convert raw image bytes to a numpy array suitable for DeepFace.
+#     Prioritizes OpenCV (cv2) to avoid Pillow vulnerabilities and improve throughput.
+#     Falls back to a hardened Pillow decoder strictly whitelisted to JPEG and PNG.
+#     """
+#     try:
+#         import numpy as np
+
+#         # 1. PRIMARY PATH: OpenCV (Fast, native C++, immune to Pillow CVEs)
+#         try:
+#             import cv2
+#             nparr = np.frombuffer(image_bytes, np.uint8)
+#             img_bgr = cv2.imdecode(nparr, cv2.IMREAD_COLOR)
+#             if img_bgr is not None:
+#                 return cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
+#         except Exception as cv_err:
+#             logger.debug(f"OpenCV decoding failed, attempting hardened PIL fallback: {cv_err}")
+
+#         # 2. HARDENED PIL FALLBACK:
+#         # Strictly restrict 'formats' to JPEG and PNG.
+#         # This prevents Pillow from ever invoking EpsImagePlugin (CVE-2026-112900)
+#         # or TiffImagePlugin (CVE-2026-112393).
+#         from PIL import Image
+#         Image.MAX_IMAGE_PIXELS = 10_000_000  # Guard against decompression bomb DoS
+
+#         with Image.open(io.BytesIO(image_bytes), formats=["JPEG", "PNG"]) as img:
+#             return np.array(img.convert("RGB"))
+
+#     except Exception as exc:
+#         logger.warning(f"Image array conversion failed: {exc}")
+#         return image_bytes

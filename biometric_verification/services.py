@@ -312,16 +312,37 @@ class BiometricService:
     # Internal helpers
     # ------------------------------------------------------------------
 
+    # @staticmethod
+    # def _decode_frame(frame_b64: str) -> bytes:
+    #     """
+    #     Decode a base64 image string to raw bytes.
+    #     Strips the optional data URI prefix (data:image/jpeg;base64,…).
+    #     """
+    #     if "," in frame_b64:
+    #         frame_b64 = frame_b64.split(",", 1)[1]
+    #     return base64.b64decode(frame_b64)
+
     @staticmethod
     def _decode_frame(frame_b64: str) -> bytes:
         """
-        Decode a base64 image string to raw bytes.
-        Strips the optional data URI prefix (data:image/jpeg;base64,…).
+        Decode a base64 image string and validate image magic bytes.
+        Rejects non-JPEG and non-PNG payloads before any parser runs.
         """
         if "," in frame_b64:
             frame_b64 = frame_b64.split(",", 1)[1]
-        return base64.b64decode(frame_b64)
+        raw_bytes = base64.b64decode(frame_b64)
 
+        # Enforce image magic bytes
+        # JPEG: starts with FF D8 FF
+        # PNG:  starts with 89 50 4E 47 0D 0A 1A 0A
+        is_jpeg = raw_bytes.startswith(b"\xff\xd8\xff")
+        is_png = raw_bytes.startswith(b"\x89PNG\r\n\x1a\n")
+
+        if not (is_jpeg or is_png):
+            raise ValueError("Unsupported or potentially unsafe image format. Only JPEG and PNG are allowed.")
+
+        return raw_bytes
+        
     @staticmethod
     def _fetch_insuree_photo(document) -> bytes:
         """
